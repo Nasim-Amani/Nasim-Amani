@@ -12,7 +12,7 @@ Most projects started with a question the previous one left open.
 **1. Can comfort explain demand?** ⚡
 My MSc began with Transformers for electricity load forecasting, using **human thermal comfort indices**
 instead of raw weather data as inputs.
-*(manuscript under review)* [code](https://github.com/Nasim-Amani/thermal-comfort-load-transformer)
+*(manuscript under revision)* [code](https://github.com/Nasim-Amani/thermal-comfort-load-transformer)
 
 **2. Which attention works, and when?** 🔍
 That made me curious about attention itself. I compared **additive, global and multi-head attention**
