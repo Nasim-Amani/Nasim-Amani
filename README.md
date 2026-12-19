@@ -25,7 +25,7 @@ With 13 years of real airport observations from Oman, I tested this step by step
 *(manuscript under review)*
 
 **4. Can a model show *why* it decides?** 🦠
-In this study, I applied transfer learning to SEM images of fuel-cell electrodes and used Grad-CAM
+I applied transfer learning to SEM images of microbial fuel-cell electrodes and used **Grad-CAM**
 to check that the models looked at the right regions, and compared the results with the team's electrochemical measurements.
 → [*Bioresources and Bioprocessing* (2026)](https://link.springer.com/article/10.1186/s40643-026-01160-y) · [code](https://github.com/Nasim-Amani/sem-mfc-biofilm-classification)
 
