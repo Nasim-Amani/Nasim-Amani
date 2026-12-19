@@ -25,9 +25,9 @@ With 13 years of real airport observations from Oman, I tested this step by step
 *(manuscript under review)*
 
 **4. Can a model show *why* it decides?** 🦠
-In a collaborative study, we applied transfer learning to SEM images of fuel-cell electrodes and used **Grad-CAM**
-to check that the models looked at the right regions, validated against independent electrochemical measurements.
-→ *Bioresources and Bioprocessing* (accepted) · [code](https://github.com/Nasim-Amani/sem-mfc-biofilm-classification)
+In this study, I applied transfer learning to SEM images of fuel-cell electrodes and used Grad-CAM
+to check that the models looked at the right regions, and compared the results with the team's electrochemical measurements.
+→ [*Bioresources and Bioprocessing* (2026)](https://link.springer.com/article/10.1186/s40643-026-01160-y) · [code](https://github.com/Nasim-Amani/sem-mfc-biofilm-classification)
 
 **5. Now: rare and abrupt events** 📉
 I'm working on sudden ramp events in 1-second solar data, where common metrics can make forecasts look better than they are,
